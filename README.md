@@ -1,4 +1,4 @@
-# Snake
+# Snake Game
 
 A small Snake game built with Python and pygame. Guide the snake toward the red food, grow longer, and keep clear of the walls and your own tail.
 
